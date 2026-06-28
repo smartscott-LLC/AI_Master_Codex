@@ -1,4 +1,4 @@
-**The Day AI Changed Forever:** /The Sovereign Master Codex/
+**The Day AI Changed Forever:** **/The Sovereign Master Codex/**
 
 Written by Scott Slater - Owner and Fopunder of smartscott.com LLC
 
